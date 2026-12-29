@@ -1,0 +1,129 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# How It Works Section
+--------------------------------------------------------------*/
+.how-it-works {
+  padding: 96px 0;
+
+  @media (max-width: 768px) {
+    padding: 72px 0;
+  }
+
+  .rail {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    padding-top: 12px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 67px;
+      height: 2px;
+      background: linear-gradient(to right,
+          var(--accent-color),
+          color-mix(in srgb, var(--accent-color), transparent 70%));
+    }
+
+    @media (max-width: 992px) {
+      grid-template-columns: 1fr;
+      gap: 0;
+      padding-left: 28px;
+
+      &::before {
+        left: 6px;
+        right: auto;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        height: auto;
+        background: linear-gradient(to bottom,
+            var(--accent-color),
+            color-mix(in srgb, var(--accent-color), transparent 70%));
+      }
+    }
+  }
+
+  .step {
+    position: relative;
+
+    .stamp {
+      display: block;
+      width: fit-content;
+      font-family: var(--nav-font);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-color);
+      border: 1px solid color-mix(in srgb, var(--accent-color), transparent 55%);
+      border-radius: 8px;
+      padding: 4px 10px;
+      margin-bottom: 18px;
+    }
+
+    .dot {
+      display: block;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--background-color);
+      border: 3px solid var(--accent-color);
+      margin-bottom: 26px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 15px;
+      margin: 0;
+      color: color-mix(in srgb, var(--default-color), transparent 8%);
+    }
+
+    @media (max-width: 992px) {
+      padding: 0 0 36px;
+
+      .dot {
+        position: absolute;
+        left: -28px;
+        top: 6px;
+        margin: 0;
+      }
+
+      .stamp {
+        margin-bottom: 12px;
+      }
+    }
+  }
+
+  .rail-foot {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 56px;
+    padding: 20px 24px;
+    border-radius: var(--radius-card, 18px);
+    background: var(--surface-color);
+
+    i {
+      font-size: 24px;
+      color: var(--accent-color);
+    }
+
+    p {
+      margin: 0;
+      color: var(--heading-color);
+    }
+
+    @media (max-width: 992px) {
+      margin-top: 16px;
+    }
+  }
+}

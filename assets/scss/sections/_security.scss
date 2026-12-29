@@ -1,0 +1,153 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Security Section
+--------------------------------------------------------------*/
+.security {
+  padding: 96px 0;
+
+  @media (max-width: 768px) {
+    padding: 72px 0;
+  }
+
+  .commit {
+    display: flex;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+
+    &:first-child {
+      padding-top: 0;
+    }
+
+    &:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h3 {
+      font-size: 19px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin: 0;
+      font-size: 15px;
+    }
+  }
+
+  .commit-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--accent-color), transparent 85%);
+    color: var(--accent-color);
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .audit-log {
+    background: var(--surface-color);
+    border-radius: var(--radius-card, 18px);
+    padding: 28px;
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+
+    @media (max-width: 576px) {
+      padding: 20px;
+    }
+
+    .log-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      font-weight: 600;
+      color: var(--heading-color);
+
+      i {
+        color: var(--accent-color);
+        margin-right: 6px;
+      }
+    }
+
+    .live {
+      font-family: var(--nav-font);
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+
+      &::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--accent-color);
+        animation: relay-pulse 1.6s infinite;
+      }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-family: var(--nav-font);
+      font-size: 13px;
+    }
+
+    li {
+      display: grid;
+      grid-template-columns: 76px 96px 1fr;
+      gap: 12px;
+      padding: 11px 0;
+      border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+
+      @media (max-width: 576px) {
+        grid-template-columns: 70px 1fr;
+
+        .what {
+          grid-column: 2;
+        }
+      }
+    }
+
+    .t {
+      color: color-mix(in srgb, var(--default-color), transparent 25%);
+    }
+
+    .who {
+      color: var(--accent-color);
+    }
+
+    .what {
+      color: var(--heading-color);
+    }
+
+    .log-foot {
+      margin: 16px 0 0;
+      font-size: 13px;
+
+      i {
+        color: var(--accent-color);
+        margin-right: 4px;
+      }
+    }
+  }
+
+  @keyframes relay-pulse {
+
+    0%,
+    100% {
+      opacity: 1;
+    }
+
+    50% {
+      opacity: 0.3;
+    }
+  }
+}

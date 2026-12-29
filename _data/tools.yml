@@ -1,0 +1,25 @@
+- name: Entry Mapper
+  slug: entry-mapper
+  path: /entry-mapper/
+  category: Mapping
+  icon: bi-pin-map
+  url: "https://akirasy.github.io/entry-mapper/"
+  repo_url: "https://github.com/akirasy/entry-mapper"
+  summary: "Entry mapping web tool published as a GitHub Pages sub-site."
+  highlights:
+    - "Live at akirasy.github.io/entry-mapper/"
+    - "Built for structured entry mapping tasks"
+    - "Created independently while learning programming"
+
+- name: Dengue Mapper
+  slug: dengue-mapper
+  path: /dengue-mapper/
+  category: Mapping
+  icon: bi-map
+  url: "https://akirasy.github.io/dengue-mapper/"
+  repo_url: "https://github.com/akirasy/dengue-mapper"
+  summary: "Dengue mapping sub-site published under akirasy.github.io."
+  highlights:
+    - "Live at akirasy.github.io/dengue-mapper/"
+    - "Focused on dengue mapping and visual reference"
+    - "Developed as a self-taught hobby project"

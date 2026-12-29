@@ -1,0 +1,44 @@
+- title: Home
+  url: "#hero"
+
+- title: Web Apps
+  url: "#projects"
+  children:
+    - title: Entry Mapper
+      url: "https://akirasy.github.io/entry-mapper/"
+      external: true
+    - title: Dengue Mapper
+      url: "https://akirasy.github.io/dengue-mapper/"
+      external: true
+
+- title: Notes
+  url: "#projects"
+  children:
+    - title: Simple Notes
+      url: "https://akirasy.github.io/simple-notes/"
+      external: true
+    - title: Medical Notes
+      url: "https://akirasy.github.io/medical-notes/"
+      external: true
+
+- title: Android
+  url: "#projects"
+  children:
+    - title: Black4Battery
+      url: ""
+      external: true
+    - title: Angpaw Raya
+      url: ""
+      external: true
+    - title: Math Workbook Jr
+      url: ""
+      external: true
+    - title: Price To Value
+      url: ""
+      external: true
+    - title: BMI Calculator
+      url: ""
+      external: true
+
+- title: About
+  url: "#faq"

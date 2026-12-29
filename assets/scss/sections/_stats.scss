@@ -1,0 +1,81 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Stats Section
+--------------------------------------------------------------*/
+.stats {
+  .stat-band {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--surface-color);
+    border-radius: var(--radius-card, 18px);
+    box-shadow: var(--shadow-card, none);
+
+    @media (max-width: 992px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 576px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .stat {
+    padding: 40px 32px;
+    border-right: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+
+    &:last-child {
+      border-right: 0;
+    }
+
+    @media (max-width: 992px) {
+      border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+
+      &:nth-child(2n) {
+        border-right: 0;
+      }
+
+      &:nth-last-child(-n + 2) {
+        border-bottom: 0;
+      }
+    }
+
+    @media (max-width: 576px) {
+      padding: 28px 24px;
+      border-right: 0;
+
+      &:nth-last-child(2) {
+        border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+      }
+    }
+  }
+
+  .stat-num {
+    display: block;
+    font-family: var(--heading-font);
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    color: var(--accent-color);
+    margin-bottom: 8px;
+
+    @media (max-width: 1200px) {
+      font-size: 40px;
+    }
+  }
+
+  .stat-label {
+    display: block;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--heading-color);
+  }
+
+  .stat-source {
+    margin: 16px 0 0;
+    text-align: center;
+    font-family: var(--nav-font);
+    font-size: 12px;
+    color: color-mix(in srgb, var(--default-color), transparent 15%);
+  }
+}

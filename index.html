@@ -1,0 +1,318 @@
+---
+layout: index
+title: akirasy
+is_home: true
+description: "akirasy — Learn programming language by myself. Doing this as a hobby."
+---
+
+<!-- Hero Section -->
+<section id="hero" class="hero section">
+
+  <div class="container">
+    <div class="row gy-5 align-items-center">
+
+      <div class="col-lg-8" data-aos="fade-up">
+        <span class="hero-kicker"><i class="bi bi-terminal"></i> akirasy · GitHub Pages</span>
+        <h1>Learning to code, one project at a time.</h1>
+        <p class="lead">Learn programming by myself. Doing this as a hobby — building Android Compose apps, Jekyll static sites, Python &amp; Django tools, JavaScript utilities, and Google Apps Script workflows on Debian and Gentoo Linux.</p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-relay">Explore Projects <i class="bi bi-arrow-right"></i></a>
+          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener" class="btn-relay-ghost"><i
+              class="bi bi-github"></i> GitHub Profile</a>
+        </div>
+        <p class="hero-note"><i class="bi bi-check2"></i> Self-taught <span></span> <i class="bi bi-check2"></i> Built as a hobby <span></span> <i class="bi bi-check2"></i> Donation motivated</p>
+      </div>
+
+    </div>
+  </div>
+
+</section><!-- /Hero Section -->
+
+<!-- Projects Bento Section -->
+<section id="projects" class="features section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <span class="subtitle">Projects</span>
+    <h2>Pages hosted under akirasy.github.io</h2>
+    <div class="title-decoration">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>Standalone web tools, mapping utilities, and reference notes published on GitHub Pages, organized in one place.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+    <div class="bento bento-two">
+
+      <div class="tile tile-booking" data-aos="fade-up" data-aos-delay="100">
+        <div>
+          <span class="tile-label">Tools &amp; Web Apps</span>
+          <h3>Interactive mapping tools and small web utilities.</h3>
+          <p>Focused browser tools built while practicing structured data entry, mapping views, and clean front-end workflows.</p>
+        </div>
+        <div class="booking-mock">
+          <ul class="service-list">
+            {% for project in site.data.tools %}
+              <li{% if forloop.first %} class="selected"{% endif %}>
+                <a href="{{ project.url }}" target="_blank" rel="noopener">
+                  <span>
+                    <i class="bi {{ project.icon }} me-1"></i> {{ project.name }}
+                    <small>{{ project.path }} · {{ project.category }}</small>
+                  </span>
+                  <strong>Open <i class="bi bi-arrow-up-right"></i></strong>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+      <div class="tile tile-booking" data-aos="fade-up" data-aos-delay="200">
+        <div>
+          <span class="tile-label">Quick Notes &amp; Docs</span>
+          <h3>Readable notes and medical study references.</h3>
+          <p>Lightweight static pages kept online for fast lookup, personal organization, and distraction-free reading.</p>
+        </div>
+        <div class="booking-mock">
+          <ul class="service-list">
+            {% for project in site.data.docs %}
+              <li{% if forloop.first %} class="selected"{% endif %}>
+                <a href="{{ project.url }}" target="_blank" rel="noopener">
+                  <span>
+                    <i class="bi {{ project.icon }} me-1"></i> {{ project.name }}
+                    <small>{{ project.path }} · {{ project.category }}</small>
+                  </span>
+                  <strong>Open <i class="bi bi-arrow-up-right"></i></strong>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section><!-- /Projects Bento Section -->
+
+<!-- Approach Section -->
+<section id="how-it-works" class="how-it-works section dark-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <span class="subtitle">Workflow</span>
+    <h2>How a hobby project takes shape</h2>
+    <div class="title-decoration">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>Learning programming by myself works best when every idea becomes something practical to run, automate, or read.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+    <div class="rail">
+
+      <div class="step" data-aos="fade-up" data-aos-delay="100">
+        <span class="stamp">01</span>
+        <span class="dot"></span>
+        <h3>Learn independently</h3>
+        <p>Pick up languages and frameworks at my own pace — from Python, Django, and JavaScript to Android Jetpack Compose and Google Apps Script.</p>
+      </div>
+
+      <div class="step" data-aos="fade-up" data-aos-delay="200">
+        <span class="stamp">02</span>
+        <span class="dot"></span>
+        <h3>Build for real use</h3>
+        <p>Keep projects focused and useful — whether mapping entries and dengue data, automating tasks, or keeping reference notes handy.</p>
+      </div>
+
+      <div class="step" data-aos="fade-up" data-aos-delay="300">
+        <span class="stamp">03</span>
+        <span class="dot"></span>
+        <h3>Run on Linux</h3>
+        <p>Code and test inside Debian and Gentoo Linux setups, pairing lightweight terminal workflows with clean templates like Jekyll and Bootstrap 5.</p>
+      </div>
+
+      <div class="step" data-aos="fade-up" data-aos-delay="400">
+        <span class="stamp">04</span>
+        <span class="dot"></span>
+        <h3>Share openly</h3>
+        <p>Publish static pages under akirasy.github.io so every tool and note collection stays accessible anywhere.</p>
+      </div>
+
+    </div>
+
+    <div class="rail-foot" data-aos="fade-up">
+      <i class="bi bi-stars"></i>
+      <p>Doing this as a hobby keeps the focus on curiosity, steady learning, and building things that might be helpful to others too.</p>
+    </div>
+  </div>
+
+</section><!-- /Approach Section -->
+
+<!-- Focus Tracks Section -->
+<section id="audiences" class="audiences section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <span class="subtitle">Tech Stack &amp; Linux</span>
+    <h2>What I code in and run daily</h2>
+    <div class="title-decoration">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>Alongside the web tools and notes hosted here, I enjoy experimenting across mobile UI, web backends, automation scripts, and Linux environments.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+    <div class="row gy-5 align-items-start">
+
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <article class="audience">
+          <div class="audience-head-visual">
+            <span class="icon-box"><i class="bi bi-code-slash"></i></span>
+            <span class="tag-pill"><i class="bi bi-braces"></i> Languages &amp; Frameworks</span>
+          </div>
+          <div class="audience-body">
+            <h3>Building across mobile, web, static sites, and scripts.</h3>
+            <ul>
+              <li><i class="bi bi-check2"></i> <span><strong>Android App (Jetpack Compose)</strong> — modern declarative mobile UI</span></li>
+              <li><i class="bi bi-check2"></i> <span><strong>Python &amp; Django</strong> — backend web apps, data workflows, and scripting</span></li>
+              <li><i class="bi bi-check2"></i> <span><strong>Jekyll &amp; JavaScript</strong> — static sites, Liquid templates, and interactive browser tools</span></li>
+              <li><i class="bi bi-check2"></i> <span><strong>Google Apps Script</strong> — automating sheets, docs, and everyday Workspace tasks</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-6 offset-col" data-aos="fade-up" data-aos-delay="250">
+        <article class="audience">
+          <div class="audience-head-visual">
+            <span class="icon-box"><i class="bi bi-terminal"></i></span>
+            <span class="tag-pill"><i class="bi bi-tux"></i> Linux &amp; Environment</span>
+          </div>
+          <div class="audience-body">
+            <h3>Daily-driving Debian and Gentoo Linux.</h3>
+            <ul>
+              <li><i class="bi bi-check2"></i> <span><strong>Debian Linux user</strong> — stable daily driver for coding, builds, and web testing</span></li>
+              <li><i class="bi bi-check2"></i> <span><strong>Gentoo Linux user</strong> — hands-on source builds, Portage tuning, and learning internals</span></li>
+              <li><i class="bi bi-check2"></i> <span><strong>Git &amp; GitHub Pages</strong> — publishing static tools and documentation cleanly</span></li>
+              <li><i class="bi bi-check2"></i> <span><strong>Self-taught hobbyist</strong> — learning programming languages independently step by step</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+
+</section><!-- /Focus Tracks Section -->
+
+<!-- Stats Section -->
+{% assign tools_count = site.data.tools.size %}
+{% assign docs_count = site.data.docs.size %}
+{% assign total_pages = tools_count | plus: docs_count %}
+<section id="stats" class="stats section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <span class="subtitle">At a Glance</span>
+    <h2>A quiet corner of GitHub Pages</h2>
+    <div class="title-decoration">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>Everything linked from this homepage comes from independent hobby practice.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="stat-band">
+
+      <div class="stat">
+        <span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="{{ total_pages }}" data-purecounter-duration="1" class="purecounter">{{ total_pages }}</span></span>
+        <span class="stat-label">live GitHub Pages sub-sites</span>
+      </div>
+
+      <div class="stat">
+        <span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter">6</span></span>
+        <span class="stat-label">stacks explored (Compose, Jekyll, Python, Django, JS, Apps Script)</span>
+      </div>
+
+      <div class="stat">
+        <span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" class="purecounter">2</span></span>
+        <span class="stat-label">Linux distros used (Debian &amp; Gentoo)</span>
+      </div>
+
+      <div class="stat">
+        <span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" class="purecounter">1</span></span>
+        <span class="stat-label">hobby-driven learning journey</span>
+      </div>
+
+    </div>
+    <p class="stat-source">Hosted on GitHub Pages under akirasy.github.io.</p>
+  </div>
+
+</section><!-- /Stats Section -->
+
+<!-- About Section -->
+<section id="faq" class="faq section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <span class="subtitle">About</span>
+    <h2>akirasy</h2>
+    <div class="title-decoration">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>My random repository. Definitely good for me. May it become good for the public too.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+    <div class="row gy-4 align-items-stretch">
+
+      <div class="col-lg-5" data-aos="fade-up">
+        <div class="help-card h-100">
+          <div class="profile-logo-wrap">
+            <img src="{{ '/assets-custom/img/logo.svg' | relative_url }}" alt="{{ site.title }} profile logo" class="profile-logo">
+          </div>
+          <span class="help-label d-block">Profile</span>
+          <h3>@akirasy</h3>
+          <p>{{ site.description }}</p>
+          <ul>
+            <li><i class="bi bi-github"></i> <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">github.com/{{ site.github_username }}</a></li>
+            <li><i class="bi bi-globe"></i> akirasy.github.io</li>
+            <li><i class="bi bi-tux"></i> Debian &amp; Gentoo Linux user</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+        <div class="help-card h-100">
+          <span class="help-label">Notes &amp; Stack</span>
+          <h3>Self-taught, open, and hobby-driven</h3>
+          <p>I enjoy teaching myself programming languages and turning small ideas into practical tools—whether it is an Android Jetpack Compose screen, a Python and Django backend, a JavaScript utility, a Google Apps Script helper, or a Jekyll static site like this one.</p>
+          <div class="tech-badges">
+            <span><i class="bi bi-android2"></i> Android Compose</span>
+            <span><i class="bi bi-layers"></i> Jekyll</span>
+            <span><i class="bi bi-filetype-py"></i> Python</span>
+            <span><i class="bi bi-boxes"></i> Django</span>
+            <span><i class="bi bi-filetype-js"></i> JavaScript</span>
+            <span><i class="bi bi-file-code"></i> Google Apps Script</span>
+            <span><i class="bi bi-tux"></i> Debian</span>
+            <span><i class="bi bi-cpu"></i> Gentoo</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section><!-- /About Section -->

@@ -1,0 +1,309 @@
+/* Custom additions on top of Relay theme styles */
+
+.header .logo .logo-img {
+  max-height: 36px;
+  width: auto;
+  margin-right: 0;
+  display: block;
+}
+
+.footer .about-widget .logo .footer-logo-img {
+  max-height: 34px;
+  width: auto;
+  display: block;
+}
+
+.faq .help-card .profile-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: var(--background-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+}
+
+.faq .help-card .profile-logo {
+  max-height: 58px;
+  width: auto;
+  display: block;
+}
+
+.header .btn-getstarted {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero .day-sheet .appt-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero .day-sheet .appt-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(91, 63, 214, 0.14);
+}
+
+.features .service-list li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.features .service-list li:hover {
+  border-color: var(--accent-color);
+}
+
+.features .tile-profile {
+  grid-column: 4;
+  grid-row: 1 / span 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.features .tile-profile .profile-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  color: var(--accent-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.features .tile-profile h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.features .tile-profile .profile-meta {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  font-family: var(--nav-font);
+  font-size: 12px;
+}
+
+.features .tile-profile .profile-meta li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--heading-color);
+}
+
+.features .tile-profile .profile-meta i {
+  color: var(--accent-color);
+}
+
+@media (max-width: 992px) {
+  .features .tile-profile {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+.audiences .audience-head-visual {
+  padding: 36px 32px 24px;
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--accent-color), transparent 88%),
+    color-mix(in srgb, var(--accent-color), transparent 95%));
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.audiences .audience-head-visual .icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--surface-color);
+  color: var(--accent-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.audiences .audience-head-visual .tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-color);
+  color: var(--heading-color);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.audiences .audience-head-visual .tag-pill i {
+  color: var(--accent-color);
+}
+
+.audiences .audience-body li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.integrations .chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--heading-color);
+  padding: 8px 14px;
+  border-radius: var(--radius-button, 10px);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  transition: 0.3s;
+}
+
+.integrations .chips a i {
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  transition: 0.3s;
+}
+
+.integrations .chips a:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.integrations .chips a:hover i {
+  color: var(--accent-color);
+}
+
+.features .bento.bento-two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.features .bento.bento-two .tile-booking {
+  grid-column: auto;
+  grid-row: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.features .bento.bento-two .service-list {
+  margin-bottom: 0;
+}
+
+@media (max-width: 992px) {
+  .features .bento.bento-two {
+    grid-template-columns: 1fr;
+  }
+}
+
+.audiences .audience-body li span {
+  flex: 1;
+}
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.tech-badges span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--nav-font);
+  font-size: 12px;
+  color: var(--heading-color);
+  background: color-mix(in srgb, var(--accent-color), transparent 91%);
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 78%);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+.tech-badges span i {
+  color: var(--accent-color);
+}
+
+.starter-section .starter-card.text-start {
+  text-align: left;
+}
+
+.btn-relay {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 26px;
+  border-radius: var(--radius-button, 10px);
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border: 1px solid var(--accent-color);
+  transition: 0.3s;
+}
+
+.btn-relay:hover {
+  background: color-mix(in srgb, var(--accent-color), black 12%);
+  color: var(--contrast-color);
+}
+
+.btn-relay-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 26px;
+  border-radius: var(--radius-button, 10px);
+  background: transparent;
+  color: var(--heading-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 75%);
+  transition: 0.3s;
+}
+
+.btn-relay-ghost:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.tools-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.tools .pay-mock .pay-status a {
+  color: inherit;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tools .pay-mock .pay-status a:hover {
+  text-decoration: underline;
+}
+

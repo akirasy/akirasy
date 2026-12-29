@@ -1,0 +1,63 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Clients Section
+--------------------------------------------------------------*/
+.clients {
+  padding-top: 40px;
+
+  .logo-strip {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    background: var(--surface-color);
+    border-radius: var(--radius-card, 18px);
+    box-shadow: var(--shadow-card, none);
+    overflow: hidden;
+
+    @media (max-width: 992px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 576px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .logo-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 24px;
+    border-right: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+
+    &:last-child {
+      border-right: 0;
+    }
+
+    img {
+      max-height: 44px;
+      filter: grayscale(100%);
+      opacity: 0.55;
+      transition: 0.3s;
+    }
+
+    &:hover img {
+      filter: none;
+      opacity: 1;
+    }
+
+    @media (max-width: 992px) {
+      border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+    }
+  }
+
+  .strip-note {
+    text-align: center;
+    margin: 24px 0 0;
+    font-size: 15px;
+
+    span {
+      font-weight: 600;
+      color: var(--heading-color);
+    }
+  }
+}

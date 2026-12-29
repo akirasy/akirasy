@@ -1,0 +1,25 @@
+- name: Simple Notes
+  slug: simple-notes
+  path: /simple-notes/
+  category: Notes
+  icon: bi-sticky
+  url: "https://akirasy.github.io/simple-notes/"
+  repo_url: "https://github.com/akirasy/simple-notes"
+  summary: "Minimal, straightforward note-taking web page on GitHub Pages."
+  highlights:
+    - "Live at akirasy.github.io/simple-notes/"
+    - "Focused on simple, distraction-free notes"
+    - "Built through hands-on coding practice"
+
+- name: Medical Notes
+  slug: medical-notes
+  path: /medical-notes/
+  category: Notes
+  icon: bi-journal-medical
+  url: "https://akirasy.github.io/medical-notes/"
+  repo_url: "https://github.com/akirasy/medical-notes"
+  summary: "Structured medical study and reference notes hosted on GitHub Pages."
+  highlights:
+    - "Live at akirasy.github.io/medical-notes/"
+    - "Dedicated space for medical reference notes"
+    - "Hosted cleanly alongside other hobby sub-pages"

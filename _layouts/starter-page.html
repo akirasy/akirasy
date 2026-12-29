@@ -1,0 +1,54 @@
+---
+layout: default
+body_class: starter-page-page
+---
+<!-- Page Title -->
+<div class="page-title">
+  <div class="heading">
+    <div class="container">
+      <div class="row d-flex justify-content-center text-center">
+        <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+          <span class="subtitle">{{ page.subtitle | default: site.title }}</span>
+          <h1 class="heading-title">{{ page.title | default: 'Starter Page' }}</h1>
+          {% if page.description %}
+            <p class="mb-0">{{ page.description }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+  <nav class="breadcrumbs" data-aos="fade-up" data-aos-delay="200">
+    <div class="container">
+      <ol>
+        <li><a href="{{ '/' | relative_url }}" aria-label="Home"><i class="bi bi-house-door"></i></a></li>
+        <li class="current">{{ page.title | default: 'Starter Page' }}</li>
+      </ol>
+    </div>
+  </nav>
+</div><!-- End Page Title -->
+
+{% if page.raw_sections %}
+  {{ content }}
+{% else %}
+  <!-- Starter Section -->
+  <section id="starter-section" class="starter-section section">
+    {% if page.section_subtitle or page.section_title or page.section_description %}
+      <div class="container section-title" data-aos="fade-up">
+        {% if page.section_subtitle %}<span class="subtitle">{{ page.section_subtitle }}</span>{% endif %}
+        {% if page.section_title %}<h2>{{ page.section_title }}</h2>{% endif %}
+        <div class="title-decoration">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        {% if page.section_description %}<p>{{ page.section_description }}</p>{% endif %}
+      </div><!-- End Section Title -->
+    {% endif %}
+
+    <div class="container" data-aos="fade-up">
+      <div class="starter-card{% if page.card_align == 'left' %} text-start{% endif %}">
+        {{ content }}
+      </div>
+    </div>
+  </section><!-- /Starter Section -->
+{% endif %}
